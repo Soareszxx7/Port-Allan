@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0a031a;
+}
+header{
+    background-color: #09030e;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 3px 3px 10px #24083a;
+}
+header h1{
+    display: flex;
+    font-size: 30px;
+    justify-content: flex-start;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+header h1 span{
+    color: #2f084d;
+    padding: 0 5px;
+    font-size: 28px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.nav-bar{
+    display: flex;
+    justify-content: end;
+    margin-right: 50px;
+    margin-top: -30px;
+}
+.nav-bar ul{
+    list-style: none;
+    display: flex;
+}
+.nav-bar li{
+    margin: 0 10px;
+}
+.nav-bar a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.nav-bar a:hover{
+    color: #2f084d;
+    transition: 0.3s;
+}
+main{
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.6;
+}
+.content-principal{
+    margin-top: 100px;
+}
+section img{
+    width: 500px;
+    border-radius: 100px;
+    box-shadow: 3px 3px 15px #24083a;
+}
+.apresentação-pessoal{
+    margin-top: 10px;
+    font-size: 18px;
+}
+.apresentação-pessoal h1{
+    color: rgb(80, 18, 131);
+}
+.apresentação-pessoal p{
+    color: rgb(80, 18, 131);
+}
+.botoes-linkar{
+    margin-top: 10px;
+}
+button{
+    background-color: #2f084d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 2px 2px 5px #000000;
+}
+button a{
+    color: white;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+button:hover{
+    background-color: #621e96;
+    transition: 0.3s;
+}
